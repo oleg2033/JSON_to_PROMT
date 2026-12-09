@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -29,7 +30,7 @@ android {
     }
 }
 
-// Новый синтаксис для Kotlin в Gradle 9+
+// Теперь этот блок сработает, так как плагин Kotlin подключен
 kotlin {
     compilerOptions {
         jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
