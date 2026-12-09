@@ -20,11 +20,12 @@ jobs:
         distribution: 'temurin'
         cache: gradle
 
-    - name: Grant execute permission for gradlew
-      run: chmod +x gradlew
+    # --- ВОТ ЗДЕСЬ МЫ УБРАЛИ gradlew И ИСПОЛЬЗУЕМ СИСТЕМНЫЙ GRADLE ---
+    - name: Setup Gradle
+      uses: gradle/actions/setup-gradle@v3
 
     - name: Build with Gradle
-      run: ./gradlew assembleDebug
+      run: gradle assembleDebug # Команда без "./"
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
