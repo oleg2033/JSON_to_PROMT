@@ -35,7 +35,7 @@ android {
 dependencies {
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)
-    iimplementation(libs.android.material)
+    implementation(libs.android.material)
     implementation(libs.androidx.startup.runtime)
     implementation(libs.androidx.interpolator)
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
