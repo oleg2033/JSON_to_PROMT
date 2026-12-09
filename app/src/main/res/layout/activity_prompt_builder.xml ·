@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="КАДРИРОВАНИЕ" android:textStyle="bold"/>
+        <EditText android:id="@+id/etFraming" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Close-up, medium shot, wide shot"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="РАКУРС" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etAngle" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Low angle, eye level"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ПОЗА" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etPose" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Sitting on a chair, looking at camera" android:minLines="3"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="КТО (лицо, волосы, особенности)" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etWho" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Young man, blue eyes, messy hair, small scar on cheek" android:minLines="2"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ОДЕЖДА" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etClothes" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Blue t-shirt, black shorts" android:minLines="2"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ФОН" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Studio background, green grass" android:minLines="2"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="СВЕТ" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etLight" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Studio lighting, soft shadows"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ОПТИКА (объектив, камера)" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etOptics" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="85mm lens, f/1.8, bokeh"/>
+
+        <Button
+            android:id="@+id/btnGeneratePrompt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сгенерировать и перевести промт"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
