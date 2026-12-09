@@ -1,0 +1,23 @@
+[versions]
+agp = "8.2.0"
+kotlin = "2.3.21"
+coreKtx = "1.12.0"
+junit = "4.13.2"
+appcompat = "1.6.1"
+constraintlayout = "2.1.4"
+material = "1.11.0"
+startup = "1.1.1"
+interpolator = "1.0.0"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+android.material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx.startup.runtime = { group = "androidx.startup", name = "startup-runtime", version.ref = "startup" }
+androidx.interpolator = { group = "androidx.interpolator", name = "interpolator", version.ref = "interpolator" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
