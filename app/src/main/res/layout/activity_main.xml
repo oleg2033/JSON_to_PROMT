@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnPickOpenPose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выбрать скелет OpenPose"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnPickPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выбрать ФОТО с позой"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnBuildPrompt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Создать промт вручную"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/resultTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Результат появится здесь..."
+            android:textSize="18sp"
+            android:lineSpacingExtra="6dp"/>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnInsertToPrompt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Вставить описание в промт"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"/>
+</LinearLayout>
