@@ -14,7 +14,7 @@ androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = 
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
-android.material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+android-material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 androidx.startup.runtime = { group = "androidx.startup", name = "startup-runtime", version.ref = "startup" }
 androidx.interpolator = { group = "androidx.interpolator", name = "interpolator", version.ref = "interpolator" }
 
